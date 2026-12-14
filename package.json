@@ -7,10 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "seed:assessments": "node scripts/seed-assessment-data.mjs",
     "test": "vitest run && node --test tests/integrations/*.test.mts"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "^1.0.1",
+    "@next/env": "16.3.6",
     "fflate": "^0.8.3",
     "jose": "^5.9.6",
     "jspdf": "^4.2.1",

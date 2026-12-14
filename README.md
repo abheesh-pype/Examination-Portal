@@ -35,6 +35,16 @@ curl -X POST http://localhost:3000/api/auth/setup \
 
 The endpoint creates the administrator only when the user table is empty and permanently records that setup has completed. It returns no credentials. Keep the setup token private and remove `INITIAL_ADMIN_SETUP_TOKEN` from the deployment environment after setup. Do not expose any of these variables to client-side code.
 
+## Sample assessment data
+
+To add sample data to the PostgreSQL database configured by `DATABASE_URL` in `.env.local`, run:
+
+```bash
+npm run seed:assessments
+```
+
+The seed creates Mathematics, Computer Science, and English Language categories with related subcategories and topics, 90 active sample multiple-choice questions, and one 30-question practice assessment per category. It can be run again safely; matching sample rows are updated rather than duplicated. Review the sample content and assessment schedule/settings before using it outside a development environment.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
